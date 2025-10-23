@@ -5,6 +5,10 @@ before kodbök 'frau' Mutter [i.b. mÅderი ](mµR) was born @1934, my grand pa
 
 They all t. 🍤 tempo change dates, but dass isst egal (de 💡 iTE); 
 
+[https://крокодил24.рф/zhurnal-1979-god/](https://xn--24-jlcqiajubr.xn--p1ai/zhurnal-1979-god/)
+
+ 
+
 [<img width="1649" height="752" alt="image" src="https://github.com/user-attachments/assets/3ce27938-1aa5-4d69-94b2-360647cec835" />](https://ru.wikipedia.org/wiki/Крокодил_(журнал))
 
 
