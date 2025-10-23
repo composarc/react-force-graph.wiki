@@ -15,4 +15,7 @@ They all t. 🍤 tempo change dates, but dass isst egal (de 💡 iTE);
 
 
 
-<img width="751" height="2202" alt="image" src="https://github.com/user-attachments/assets/c371a296-b99b-4e71-9a5f-34468aa67e67" />
+[<img width="751" height="2202" alt="image" src="https://github.com/user-attachments/assets/c371a296-b99b-4e71-9a5f-34468aa67e67" />](https://sovietime.ru/skachat-sovetskie-uchebniki)
+
+
+
